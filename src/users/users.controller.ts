@@ -29,6 +29,11 @@ export class UsersController {
     );
   }
 
+  @Get(':id')
+  findOne(@Param('id') id: string): User | undefined {
+    return this.usersService.findOne(Number(id));
+  }
+
   @Post()
   create(@Body() body: Omit<User, 'id'>): User {
     return this.usersService.create(body);

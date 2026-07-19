@@ -10,6 +10,10 @@ export class UsersService {
     return this.databaseService.readAll();
   }
 
+  findOne(id: number): User | undefined {
+    return this.findAll().find((user) => user.id === id);
+  }
+
   findByAgeRange(minAge?: number, maxAge?: number): User[] {
     return this.findAll().filter((user) => {
       if (minAge !== undefined && user.age < minAge) return false;
@@ -37,8 +41,12 @@ export class UsersService {
     return users[index];
   }
 
-  remove(id: number): void {
+  remove(id: number): User | null {
+    const deletedUser = this.findOne(id);
     const users = this.findAll().filter((u) => u.id !== id);
+
     this.databaseService.writeAll(users);
+
+    return deletedUser || null;
   }
 }

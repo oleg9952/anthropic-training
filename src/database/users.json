@@ -2,7 +2,7 @@
   {
     "id": 1,
     "name": "Ada Lovelace",
-    "age": 36,
+    "age": 23,
     "email": "ada@example.com"
   },
   {
@@ -10,5 +10,41 @@
     "name": "Alan Turing",
     "age": 41,
     "email": "alan@example.com"
+  },
+  {
+    "id": 3,
+    "name": "Oleg Parkhomenko",
+    "age": 33,
+    "email": "oleg.parhomenko2599@gmail.com"
+  },
+  {
+    "id": 5,
+    "name": "Marcus Chen",
+    "age": 28,
+    "email": "marcus.chen@example.com"
+  },
+  {
+    "id": 7,
+    "name": "James Rodriguez",
+    "age": 45,
+    "email": "james.rodriguez@example.com"
+  },
+  {
+    "id": 9,
+    "name": "Oliver Davis",
+    "age": 32,
+    "email": "oliver.davis@example.com"
+  },
+  {
+    "id": 11,
+    "name": "Noah Thompson",
+    "age": 27,
+    "email": "noah.thompson@example.com"
+  },
+  {
+    "id": 12,
+    "name": "Ava Garcia",
+    "age": 21,
+    "email": "ava.garcia@example.com"
   }
 ]
